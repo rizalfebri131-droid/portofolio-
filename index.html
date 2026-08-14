@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Personal portofolio Rizal - Pelajar Teknik Jaringan Komputer dan Telekomunikasi">
+    <meta name="author" content="Rizal Febri Abimanyu">
+
+    <title>Rizal Febri Abimanyu | Personal Portfolio</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         NAVIGATION
+    ========================== -->
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="#home" class="nav-name">
+                Rizal Febri Abimanyu
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+                ☰
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li>
+                    <a href="#home" class="nav-link active">Home</a>
+                </li>
+
+                <li>
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+
+                <li>
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+
+                <li>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+
+            <button class="theme-toggle" id="themeToggle" aria-label="Ubah tema">
+                🌙
+            </button>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- =========================
+             HOME
+        ========================== -->
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <p class="hero-greeting">
+                    Halo, saya
+                </p>
+
+                <h1>
+                    Rizal Febri Abimanyu
+                </h1>
+
+                <h2>
+                    Student & Technology Enthusiast
+                </h2>
+
+                <p class="hero-description">
+                    Saya adalah pelajar Teknik Jaringan Komputer dan
+                    Telekomunikasi yang tertarik pada jaringan komputer,
+                    Linux, MikroTik, dan pengembangan website.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#about" class="button primary-button">
+                        Tentang Saya
+                    </a>
+
+                    <a href="#contact" class="button secondary-button">
+                        Hubungi Saya
+                    </a>
+                </div>
+
+            </div>
+
+
+            <!-- FOTO PROFIL -->
+            <div class="hero-photo">
+
+                <div class="photo-container">
+
+                    <img
+                        src="image.png"
+                        alt="Foto profil Rizal"
+                        class="profile-photo"
+                    >
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             ABOUT
+        ========================== -->
+        <section id="about" class="section about-section">
+
+            <div class="section-heading">
+
+                <p class="section-label">
+                    Tentang Saya
+                </p>
+
+                <h2>
+                    About Me
+                </h2>
+
+            </div>
+
+
+            <div class="about-content">
+
+                <div class="about-photo">
+
+                    <img
+                        src="image.png"
+                        alt="Foto Rizal"
+                    >
+
+                </div>
+
+
+                <div class="about-text">
+
+                    <h3>
+                        Halo, saya Rizal 👋
+                    </h3>
+
+                    <p>
+                        Saya adalah seorang pelajar yang sedang mempelajari
+                        bidang Teknik Jaringan Komputer dan Telekomunikasi.
+                    </p>
+
+                    <p>
+                        Saya memiliki ketertarikan terhadap teknologi,
+                        khususnya jaringan komputer, sistem operasi Linux,
+                        MikroTik, dan pengembangan website.
+                    </p>
+
+                    <p>
+                        Saya terus berusaha mengembangkan kemampuan melalui
+                        pembelajaran, latihan, dan berbagai proyek sederhana.
+                    </p>
+
+
+                    <!-- BIODATA -->
+
+                    <div class="personal-info">
+
+                        <div class="info-item">
+                            <span class="info-label">Status</span>
+                            <span class="info-value">Pelajar</span>
+                        </div>
+
+                        <div class="info-item">
+                            <span class="info-label">Jurusan</span>
+                            <span class="info-value">
+                                TJKT
+                            </span>
+                        </div>
+
+                        <div class="info-item">
+                            <span class="info-label">Fokus</span>
+                            <span class="info-value">
+                                Networking & Technology
+                            </span>
+                        </div>
+
+                        <div class="info-item">
+                            <span class="info-label">Domisili</span>
+                            <span class="info-value">
+                                Indonesia
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             SKILLS
+        ========================== -->
+        <section id="skills" class="section skills-section">
+
+            <div class="section-heading">
+
+                <p class="section-label">
+                    Kemampuan
+                </p>
+
+                <h2>
+                    My Skills
+                </h2>
+
+                <p>
+                    Pilih kategori untuk melihat kemampuan yang sedang saya
+                    pelajari.
+                </p>
+
+            </div>
+
+
+            <!-- TAB MENU -->
+
+            <div class="skills-tabs" role="tablist">
+
+                <button
+                    class="skill-tab active"
+                    data-tab="networking"
+                    role="tab"
+                    aria-selected="true">
+                    Networking
+                </button>
+
+                <button
+                    class="skill-tab"
+                    data-tab="linux"
+                    role="tab"
+                    aria-selected="false">
+                    Linux
+                </button>
+
+                <button
+                    class="skill-tab"
+                    data-tab="web"
+                    role="tab"
+                    aria-selected="false">
+                    Web Development
+                </button>
+
+                <button
+                    class="skill-tab"
+                    data-tab="mikrotik"
+                    role="tab"
+                    aria-selected="false">
+                    MikroTik
+                </button>
+
+            </div>
+
+
+            <!-- TAB CONTENT -->
+
+            <div class="skills-content">
+
+                <!-- Networking -->
+
+                <div
+                    class="skill-panel active"
+                    id="networking"
+                    role="tabpanel">
+
+                    <h3>
+                        Computer Networking
+                    </h3>
+
+                    <p>
+                        Mempelajari dasar hingga konfigurasi jaringan
+                        komputer.
+                    </p>
+
+                    <ul class="skill-list">
+
+                        <li>IP Addressing</li>
+                        <li>Subnetting</li>
+                        <li>VLAN</li>
+                        <li>VLSM</li>
+                        <li>DHCP</li>
+                        <li>NAT</li>
+                        <li>Routing</li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- Linux -->
+
+                <div
+                    class="skill-panel"
+                    id="linux"
+                    role="tabpanel"
+                    hidden>
+
+                    <h3>
+                        Linux
+                    </h3>
+
+                    <p>
+                        Mempelajari penggunaan dan administrasi dasar
+                        sistem operasi Linux.
+                    </p>
+
+                    <ul class="skill-list">
+
+                        <li>Debian</li>
+                        <li>Command Line</li>
+                        <li>SSH</li>
+                        <li>Apache</li>
+                        <li>Network Configuration</li>
+                        <li>Basic Server Administration</li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- Web Development -->
+
+                <div
+                    class="skill-panel"
+                    id="web"
+                    role="tabpanel"
+                    hidden>
+
+                    <h3>
+                        Web Development
+                    </h3>
+
+                    <p>
+                        Mempelajari pembuatan website menggunakan teknologi
+                        web modern.
+                    </p>
+
+                    <ul class="skill-list">
+
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                        <li>Responsive Web Design</li>
+                        <li>UI Development</li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- MikroTik -->
+
+                <div
+                    class="skill-panel"
+                    id="mikrotik"
+                    role="tabpanel"
+                    hidden>
+
+                    <h3>
+                        MikroTik
+                    </h3>
+
+                    <p>
+                        Mempelajari konfigurasi router dan pengelolaan
+                        jaringan menggunakan MikroTik.
+                    </p>
+
+                    <ul class="skill-list">
+
+                        <li>RouterOS</li>
+                        <li>Winbox</li>
+                        <li>DHCP Server</li>
+                        <li>NAT</li>
+                        <li>Firewall</li>
+                        <li>Bandwidth Management</li>
+                        <li>Basic Routing</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CONTACT
+        ========================== -->
+        <section id="contact" class="section contact-section">
+
+            <div class="section-heading">
+
+                <p class="section-label">
+                    Hubungi Saya
+                </p>
+
+                <h2>
+                    Contact Me
+                </h2>
+
+                <p>
+                    Punya pertanyaan atau ingin menghubungi saya?
+                    Kirim pesan melalui form berikut.
+                </p>
+
+            </div>
+
+
+            <div class="contact-container">
+
+                <div class="contact-information">
+
+                    <h3>
+                        Mari Terhubung
+                    </h3>
+
+                    <p>
+                        Saya terbuka untuk berdiskusi mengenai teknologi,
+                        jaringan komputer, maupun pengembangan website.
+                    </p>
+
+
+                    <div class="contact-item">
+
+                        <span class="contact-icon">
+                            📧
+                        </span>
+
+                        <div>
+                            <strong>Email</strong>
+                            <p>
+                                rizalfebri131@gmail.com
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="contact-item">
+
+    <span class="contact-icon">
+        📱
+    </span>
+
+    <div>
+        <strong>WhatsApp</strong>
+
+        <p>
+            <a
+                href="https://wa.me/6283128038959"
+                target="_blank"
+                rel="noopener noreferrer">
+                +62 831-2803-8959
+            </a>
+        </p>
+
+    </div>
+
+</div>
+
+                    <div class="contact-item">
+
+                        <span class="contact-icon">
+                            📍
+                        </span>
+
+                        <div>
+                            <strong>Location</strong>
+                            <p>
+                                Indonesia
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CONTACT FORM -->
+
+                <form
+                    id="contactForm"
+                    class="contact-form"
+                    novalidate>
+
+                    <div class="form-group">
+
+                        <label for="name">
+                            Nama
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Masukkan nama kamu"
+                            required
+                        >
+
+                        <small
+                            class="form-error"
+                            id="nameError">
+                        </small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="nama@email.com"
+                            required
+                        >
+
+                        <small
+                            class="form-error"
+                            id="emailError">
+                        </small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="message">
+                            Pesan
+                        </label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="6"
+                            placeholder="Tulis pesan kamu..."
+                            required>
+                        </textarea>
+
+                        <small
+                            class="form-error"
+                            id="messageError">
+                        </small>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="button primary-button submit-button">
+
+                        Kirim Pesan
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <p>
+                © 2026 Rizal. All rights reserved.
+            </p>
+
+            <p>
+                Built with HTML, CSS & JavaScript.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
